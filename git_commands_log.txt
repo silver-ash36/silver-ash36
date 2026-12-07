@@ -1,0 +1,22 @@
+
+===== SECTION 01: GIT BASICS =====
+git init
+git add README.md
+git status
+git commit -m "Add README file"
+git add app.js style.css
+git commit -m "Add application files"
+git log --oneline
+git status
+
+===== SECTION 03: BRANCHING AND MERGING =====
+git branch
+git branch development
+git switch development
+git commit -m "Add development feature"
+git switch master
+git merge development
+git log --oneline --graph --all
+git merge development
+git add app.txt
+git commit -m "Merge development into master"
